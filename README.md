@@ -5,11 +5,15 @@ SIMATS School of Engineering, Chennai · Slot C · Faculty: Amirtha Rani Jagulin
 
 | Session | Folder | Files |
 |---|---|---|
-| Sessions 3 and 4 | [Assignment-1](Assignment-1) | [Assignment 1, CO1, Tasks 1 to 5](Assignment-1/Assignment-1-CO1-Tasks-1-to-5.pdf) |
+| Session 1 | [Session-1/Before-Class](Session-1/Before-Class) | [Propositions and Connectives](Session-1/Before-Class/Note-Propositions-and-Connectives.pdf), [Sentences to Symbols](Session-1/Before-Class/Note-Sentences-to-Symbols.pdf) |
+| Session 1 | [Session-1/In-Class](Session-1/In-Class) | [Discussion: Propositions](Session-1/In-Class/Discussion-Propositions.pdf) |
+| Session 2 | [Session-2/Before-Class](Session-2/Before-Class) | [Truth Tables](Session-2/Before-Class/Note-Truth-Tables.pdf), [Tautology and Contradiction](Session-2/Before-Class/Note-Tautology-and-Contradiction.pdf) |
+| Session 2 | [Session-2/In-Class](Session-2/In-Class) | [Discussion: Truth Tables](Session-2/In-Class/Discussion-Truth-Tables.pdf) |
 | Session 3 | [Session-3/Before-Class](Session-3/Before-Class) | [Equivalences](Session-3/Before-Class/Equivalences.pdf), [Proving Equivalences](Session-3/Before-Class/Material-Proving-Equivalences.pdf) |
 | Session 3 | [Session-3/In-Class](Session-3/In-Class) | [Discussion: Equivalences](Session-3/In-Class/Discussion-Equivalences.pdf) |
 | Session 4 | [Session-4/Before-Class](Session-4/Before-Class) | [Implications](Session-4/Before-Class/Implications.pdf), [Converse and Contrapositive](Session-4/Before-Class/Material-Converse-and-Contrapositive.pdf) |
 | Session 4 | [Session-4/In-Class](Session-4/In-Class) | [Discussion: Implications](Session-4/In-Class/Discussion-Implications.pdf) |
+| Sessions 3 and 4 | [Assignment-1](Assignment-1) | [Assignment 1, CO1, Tasks 1 to 5](Assignment-1/Assignment-1-CO1-Tasks-1-to-5.pdf) |
 
 ## Assignment 1 (CO1), 50 marks
 
