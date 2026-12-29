@@ -13,7 +13,14 @@ SIMATS School of Engineering, Chennai · Slot C · Faculty: Amirtha Rani Jagulin
 | Session 3 | [Session-3/In-Class](Session-3/In-Class) | [Discussion: Equivalences](Session-3/In-Class/Discussion-Equivalences.pdf) |
 | Session 4 | [Session-4/Before-Class](Session-4/Before-Class) | [Implications](Session-4/Before-Class/Implications.pdf), [Converse and Contrapositive](Session-4/Before-Class/Material-Converse-and-Contrapositive.pdf) |
 | Session 4 | [Session-4/In-Class](Session-4/In-Class) | [Discussion: Implications](Session-4/In-Class/Discussion-Implications.pdf) |
+| Session 5 | [Session-5/Before-Class](Session-5/Before-Class) | [PCNF and PDNF](Session-5/Before-Class/PCNF-and-PDNF.pdf) |
+| Session 6 | [Session-6/Before-Class](Session-6/Before-Class) | [Predicates: the basic idea](Session-6/Before-Class/Note-Predicate.pdf), [Working with predicates](Session-6/Before-Class/Predicates.pdf) |
+| Sessions 5 and 6 | [Session-5/In-Class](Session-5/In-Class) | [Class notes: equivalences, PDNF and PCNF](Session-5/In-Class/Class-Notes-Sessions-5-and-6.pdf) |
 | Sessions 3 and 4 | [Assignment-1](Assignment-1) | [Assignment 1, CO1, Tasks 1 to 5](Assignment-1/Assignment-1-CO1-Tasks-1-to-5.pdf) |
+
+Session dates: 1 and 2 on 22-12-2026, 3 and 4 on 24-12-2026, 5 and 6 on 29-12-2026.
+
+The in-class files and Assignment 1 also contain photos of my handwritten class notes.
 
 ## Assignment 1 (CO1), 50 marks
 
